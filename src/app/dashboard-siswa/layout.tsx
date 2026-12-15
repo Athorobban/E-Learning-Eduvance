@@ -1,9 +1,9 @@
 import SidebarSiswa from "./_components/SidebarSiswa";
 import HeaderSiswa from "./_components/HeaderSiswa";
-import ChatWidget from "./_components/ChatWidget";
 import { SidebarInset, SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
 import { Separator } from "@/components/ui/separator";
 import DashboardBreadcrumb from "../(dashboard)/_components/dashboard-breadcrumb";
+import ChatbotSiswa from "./_components/chatbot-siswa";
 
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -19,7 +19,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
           <div className="px-4"></div>
         </header>
         <main className="flex flex-1 flex-col items-start gap-4 p-4 pt-0">{children}</main>
-        <ChatWidget />
+        <ChatbotSiswa />
       </SidebarInset>
     </SidebarProvider>
   );
